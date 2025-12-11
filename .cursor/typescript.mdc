@@ -1,0 +1,16 @@
+---
+description: TypeScript 编码规则和最佳实践
+globs: **/*.ts, **/*.tsx, **/*.d.ts
+---
+
+# TypeScript 规则
+
+- 使用 TypeScript ≥ 5.0 规范开发
+- tsconfig.json 必须启用："strict": true（含 strictNullChecks）
+- **优先类型推断**，仅在必要时添加显式类型
+- 对象结构用 `interface`，类型组合用 `type`（union / intersection）
+- 禁止 `enum`，统一使用 `as const` + `union` 类型
+- 优先使用类型守卫，避免不必要的类型断言 as
+- 积极使用 泛型 提升可复用性与类型推断能力
+- 避免使用 `any` 类型，不确定类型时优先使用 `unknown` 或泛型
+- 熟练使用 Utility Types（如 Pick, Omit, Partial）来转换类型
