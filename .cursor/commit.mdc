@@ -47,4 +47,3 @@ Create well-formatted commits with conventional commit messages.
 - Explain why, not just what
 - Reference issues/PRs when relevant
 - Split unrelated changes into separate commits
-
